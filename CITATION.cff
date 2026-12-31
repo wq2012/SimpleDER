@@ -1,0 +1,91 @@
+cff-version: 1.2.0
+message: If you use SimpleDER in your research, please cite the accompanying papers.
+title: 'SimpleDER: A Lightweight Library to Compute Speaker Diarization Error Metrics'
+version: 0.0.8
+license: Apache-2.0
+repository-code: https://github.com/wq2012/SimpleDER
+url: https://wq2012.github.io/SimpleDER
+authors:
+- &id001
+  family-names: Wang
+  given-names: Quan
+  email: quanw@google.com
+  orcid: https://orcid.org/0000-0001-5483-0243
+keywords:
+- speaker diarization
+- DER
+- JER
+- WDER
+- evaluation metrics
+preferred-citation:
+  type: conference-paper
+  title: Speaker Diarization with LSTM
+  authors:
+  - *id001
+  - family-names: Downey
+    given-names: Carlton
+  - family-names: Wan
+    given-names: Li
+  - family-names: Mansfield
+    given-names: Philip Andrew
+  - family-names: Lopez Moreno
+    given-names: Ignacio
+  collection-title: 2018 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)
+  publisher:
+    name: IEEE
+  start: 5239
+  end: 5243
+  year: 2018
+  url: https://arxiv.org/abs/1710.10468
+  identifiers:
+  - type: other
+    value: arXiv:1710.10468
+    description: arXiv e-print
+references:
+- type: conference-paper
+  title: 'Turn-to-Diarize: Online Speaker Diarization Constrained by Transformer Transducer Speaker Turn
+    Detection'
+  authors:
+  - family-names: Xia
+    given-names: Wei
+  - family-names: Lu
+    given-names: Han
+  - *id001
+  - family-names: Tripathi
+    given-names: Anshuman
+  - family-names: Huang
+    given-names: Yiling
+  - family-names: Lopez Moreno
+    given-names: Ignacio
+  - family-names: Sak
+    given-names: Hasim
+  collection-title: 2022 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)
+  publisher:
+    name: IEEE
+  start: 8077
+  end: 8081
+  year: 2022
+  url: https://arxiv.org/abs/2109.11641
+  identifiers:
+  - type: other
+    value: arXiv:2109.11641
+    description: arXiv e-print
+- type: conference-paper
+  title: On the Success and Limitations of Auxiliary Network Based Word-Level End-to-End Neural Speaker
+    Diarization
+  authors:
+  - family-names: Huang
+    given-names: Yiling
+  - family-names: Wang
+    given-names: Weiran
+  - family-names: Zhao
+    given-names: Guanlong
+  - family-names: Liao
+    given-names: Hank
+  - family-names: Xia
+    given-names: Wei
+  - *id001
+  collection-title: Proc. Interspeech 2024
+  start: 32
+  end: 36
+  year: 2024
