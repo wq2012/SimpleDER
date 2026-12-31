@@ -172,7 +172,7 @@ We developed this package as part of the following work:
 ```
 @inproceedings{wang2018speaker,
   title={{Speaker Diarization with LSTM}},
-  author={Wang, Quan and Downey, Carlton and Wan, Li and Mansfield, Philip Andrew and Moreno, Ignacio Lopz},
+  author={Wang, Quan and Downey, Carlton and Wan, Li and Mansfield, Philip Andrew and Moreno, Ignacio Lopez},
   booktitle={2018 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
   pages={5239--5243},
   year={2018},
